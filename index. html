@@ -12,3 +12,4 @@
     <p>I am learning web development.</p>
 <script src="script.js"></script>.  </body>
 </html>
+alert("Sannu! Ina koyon JavaScript");
