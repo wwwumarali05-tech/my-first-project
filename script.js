@@ -1,0 +1,1 @@
+alert("Sannu! Ina koyon JavaScript");
